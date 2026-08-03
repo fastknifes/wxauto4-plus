@@ -17,7 +17,7 @@ w.SendMsg("hello")                 w.SendMsg("hello")
 
 | 问题 | 解决方案 |
 |------|----------|
-| ❌ wxautox4（https://github.com/cluic/wxauto） 需要付费授权码，还得联网激活 | ✅ **零成本**，`pip install` 即用 |
+| ❌ wxautox4（ https://github.com/cluic/wxauto ） 需要付费授权码，还得联网激活 | ✅ **零成本**，`pip install` 即用 |
 | ❌ 授权文件会过期、绑机器，重装就失效 | ✅ **内存级 patch**，无磁盘痕迹，永不失效 |
 | ❌ 怕改代码破坏兼容性，迁移成本高 | ✅ **只改 import 路径**，API 100% 一致 |
 | ❌ 想用 wxauto4 但被 wxautox4 锁死了 | ✅ **统一入口**，底层自动适配 |
