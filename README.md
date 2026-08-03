@@ -24,6 +24,7 @@ w.SendMsg("hello")                 w.SendMsg("hello")
 
 ---
 
+目前只破解了Python12 + wxautox4 v40.1.15, 后续根据本项目star数量去破解其他版本。
 ## 📦 安装
 
 ```
