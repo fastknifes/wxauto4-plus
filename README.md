@@ -1,3 +1,5 @@
+
+
 # 🚀 wxauto4-plus
 
 > **wxauto4 / wxautox4 免授权封装** — 改一行 import，省几百块授权费
@@ -24,7 +26,7 @@ w.SendMsg("hello")                 w.SendMsg("hello")
 
 ---
 
-目前只破解了Python12 + wxautox4 v40.1.15, 后续根据本项目star数量去破解其他版本。
+目前只破解了Python 3.12 + wxautox4 v40.1.15, 后续根据本项目star数量去破解其他版本。
 ## 📦 安装
 
 ```
